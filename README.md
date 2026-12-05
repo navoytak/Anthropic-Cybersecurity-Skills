@@ -35,6 +35,8 @@
 > ⚠️ **Community Project** — This is an independent, community-created project. Not affiliated with Anthropic PBC.
 >
 > 🔐 **Authorized & lawful use only.** This library includes offensive and dual-use techniques (e.g. red-team C2, phishing simulation, exploitation) intended for **authorized penetration testing, security research, defense, and education**. Only use them against systems you own or have **explicit written permission** to test, and comply with all applicable laws and rules of engagement. You are solely responsible for how you use these skills. See [SECURITY.md](SECURITY.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+>
+> 🛡️ **Review before local use.** This large community catalog is not a vetted or safe-to-run package. Do not enable the entire catalog or let an agent run its commands and scripts blindly. Review each skill, script, and dependency first: some may change local files, processes, or system settings, or send data to external services. Use only in an authorized, isolated test environment. Remove credentials and sensitive data from samples and configuration unless a specific step explicitly requires them; then use scoped, temporary test credentials.
 
 ## Give any AI agent the security skills of a senior analyst
 
